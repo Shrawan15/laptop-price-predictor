@@ -15,8 +15,11 @@ st.set_page_config(
 # ---------------------
 # Load Model & Data
 # ---------------------
-pipe = pickle.load(open('pipe.pkl', 'rb'))
-df = pickle.load(open('df.pkl', 'rb'))
+import os
+
+base_path = os.path.dirname(__file__)
+pipe = pickle.load(open(os.path.join(base_path, 'pipe.pkl'), 'rb'))
+df = pickle.load(open(os.path.join(base_path, 'df.pkl'), 'rb'))
 
 # ---------------------
 # Title
