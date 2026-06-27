@@ -14,7 +14,7 @@ Just select your desired specs from the dropdowns and click **Predict Price** �
 
 ## Live Demo
 
-> Deployed on Streamlit Cloud — [Click here to try it out](#) 
+> Deployed on Streamlit Cloud — [Click here to try it out](https://laptop-price-predictor-8c4dmgfpqkiuoghnmmm3wc.streamlit.app/) 
 
 ---
 
